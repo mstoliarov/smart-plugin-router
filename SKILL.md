@@ -124,16 +124,16 @@ Confirm: "Plugin/agent **X** removed."
 
 ### Agents
 
-| Task keywords | Agent | Source | Install path |
+| Task keywords | Agent | Raw URL для установки | Install path |
 |---|---|---|---|
-| legal terms, privacy policy, ToS, terms of service, GDPR, CCPA | `legal-advisor` | [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit/blob/main/agents/business-product/legal-advisor.md) | `.claude/agents/` |
-| data privacy, compliance, HIPAA, data protection | `data-privacy-compliance` | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/data-privacy-compliance/SKILL.md) | `~/.claude/skills/` (skill, not agent) |
-| code review, ревью кода, quality | `code-reviewer` | [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit/blob/main/agents/dev-tools/code-reviewer.md) | `.claude/agents/` |
-| unit test, тесты, test generation, coverage | `test-generator` | [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit/blob/main/agents/dev-tools/test-generator.md) | `.claude/agents/` |
-| security audit, уязвимость, OWASP, pentest | `security-analyzer` | [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit/blob/main/agents/dev-tools/security-analyzer.md) | `.claude/agents/` |
-| API docs, документация API, openapi, swagger | `api-docs-writer` | [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit/blob/main/agents/dev-tools/api-docs-writer.md) | `.claude/agents/` |
-| performance, оптимизация, profiling, bottleneck | `performance-optimizer` | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-testing-quality/performance-optimizer.md) | `.claude/agents/` |
-| database, SQL, migration, схема БД | `database-architect` | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-backend/database-architect.md) | `.claude/agents/` |
+| legal terms, privacy policy, ToS, GDPR, CCPA | `legal-advisor` | [rohitg00/.../business-product/legal-advisor.md](https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolkit/main/agents/business-product/legal-advisor.md) | `.claude/agents/` |
+| data privacy, compliance, HIPAA, data protection | `data-privacy-compliance` | [davila7/.../data-privacy-compliance/SKILL.md](https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/enterprise-communication/data-privacy-compliance/SKILL.md) | `~/.claude/skills/` (скилл, не агент) |
+| code review, ревью кода, quality | `code-reviewer` | [rohitg00/.../quality-assurance/code-reviewer.md](https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolkit/main/agents/quality-assurance/code-reviewer.md) | `.claude/agents/` |
+| unit test, тесты, test architecture, coverage | `test-architect` | [rohitg00/.../quality-assurance/test-architect.md](https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolkit/main/agents/quality-assurance/test-architect.md) | `.claude/agents/` |
+| security audit, уязвимость, OWASP, pentest | `security-auditor` | [rohitg00/.../quality-assurance/security-auditor.md](https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolkit/main/agents/quality-assurance/security-auditor.md) | `.claude/agents/` |
+| API docs, документация API, openapi, swagger | `api-documentation` | [rohitg00/.../developer-experience/api-documentation.md](https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolkit/main/agents/developer-experience/api-documentation.md) | `.claude/agents/` |
+| performance, оптимизация, profiling, bottleneck | `performance-engineer` | [rohitg00/.../quality-assurance/performance-engineer.md](https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolkit/main/agents/quality-assurance/performance-engineer.md) | `.claude/agents/` |
+| database, SQL, оптимизация запросов, индексы | `database-optimizer` | [rohitg00/.../data-ai/database-optimizer.md](https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolkit/main/agents/data-ai/database-optimizer.md) | `.claude/agents/` |
 
 ---
 
